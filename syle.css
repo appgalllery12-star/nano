@@ -1,0 +1,35 @@
+body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif; 
+ }
+        .header {
+            background-color: #000000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 20px;
+        }
+        .logo {
+            width: 100px;
+        }
+        .header-links a {
+            color: white;
+            padding:5px 15px ;
+            text-decoration: none;
+        }
+        .header-links a:hover {
+            background-color: #252525;
+            border-radius: 15px;
+        }
+        .header-links button {
+            background-color: #f4a300;
+            padding: 5px 15px;
+            border-radius: 15px;
+            color: white;
+            border: none;
+
+        }
+        .header-links button:hover {
+            background-color: #d18f00;
+            cursor: pointer;
+        }
